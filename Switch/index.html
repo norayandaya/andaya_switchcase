@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Combo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Combo Meal Selector</h1>
+    </div>
+    <input type="text" placeholder="Select Menu: Combo 1, Combo 2, Combo 3" id="txt_menu">
+    <button onclick="identify()">Order Now</button>
+    
+    <div class="combo"></div>
+    <h2 id="Combo1"></h2>
+    <h2 id="Combo2"></h2>
+    <h2 id="Combo3"></h2>
+
+    <script>
+        function identify(){
+            let menu = document.getElementById("txt_menu").value;
+
+            switch(menu){
+                case "Combo 1":
+                    document.getElementById("Combo1").innerText = "Food: Fried Chicken with Chao Fan Rice";
+                    document.getElementById("Combo2").innerText = "Drink: Iced Tea";
+                    document.getElementById("Combo3").innerText = "Dessert: Leche Flan";
+                break;
+
+                case "Combo 2":
+                    document.getElementById("Combo1").innerText = "Food: Pork Adobo with Chao Fan Rice";
+                    document.getElementById("Combo2").innerText = "Drink: Coke";
+                    document.getElementById("Combo3").innerText = "Dessert: Brownies";
+                break;
+
+                case "Combo 3":
+                    document.getElementById("Combo1").innerText = "Food: Spaghetti with Garlic Bread";
+                    document.getElementById("Combo2").innerText = "Drink: Royal";
+                    document.getElementById("Combo3").innerText = "Dessert: Halo-Halo";
+                break;
+            }
+        }
+    </script>
+</body>
+</html>
